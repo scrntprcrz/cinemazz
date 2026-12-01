@@ -1,0 +1,4 @@
+module CineTorrent {
+    header "CineTorrent.h"
+    export *
+}

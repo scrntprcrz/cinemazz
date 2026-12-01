@@ -1,0 +1,12 @@
+* text=auto
+*.swift text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+Vendor/** -whitespace
+*.png binary
+*.jpg binary
+*.a binary
+*.torrent binary

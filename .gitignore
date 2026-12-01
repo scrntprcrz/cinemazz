@@ -1,0 +1,26 @@
+.DS_Store
+DerivedData/
+.build/
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+*.ipa
+*.app
+*.xcresult/
+*.log
+*.zip
+.env
+.env.*
+!.env.example
+*.p12
+*.mobileprovision
+*.provisionprofile
+
+# Downloaded, verified model artifacts; regenerate with Scripts/prepare-laya.py
+.laya-download/
+Sources/Resources/Laya/
+
+# Local artifacts from the documented developer commands
+LocalDiagnostics/
+TestResults/
+DerivedData-Simulator/
